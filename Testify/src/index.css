@@ -28,6 +28,15 @@
   --status-warning: #D97706;
   --status-error: #DC2626;
   --status-info: #3B82F6;
+
+  /* Font & Font properties*/
+
+  --font-main: "Inter", sans-serif;
+  --font-title: 0.875 rem;
+  --font-content: 0.8125 rem;
+
+  --weight-title: 700;
+  --weight-content: 600;
 }
 
 /* DARK THEME */
@@ -82,6 +91,15 @@
   --color-warning: var(--status-warning);
   --color-error: var(--status-error);
   --color-info: var(--status-info);
+
+  /* TYPOGRAPHY MAPPING */
+--font-sans: var(--font-main);
+
+--text-size-title: var(--font-title);
+--text-size-content: var(--font-content);
+
+--font-weight-title: var(--weight-title);
+--font-weight-content: var(--weight-content);
 }
 
 /* GLOBAL STYLES */
@@ -93,11 +111,14 @@ html,
 body,
 #root {
   width: 100%;
-  min-height: 100%;
+  height: 100%;
   margin: 0;
 }
 
 body {
+  font-family: var(--font-main);
+  font-size: var(--font-content);
+  font-weight: var(--weight-content);
   background-color: var(--bg-page);
   color: var(--text-content);
   transition: background-color 180ms ease, color 180ms ease;
